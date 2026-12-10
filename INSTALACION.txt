@@ -1,0 +1,5 @@
+PERFIL GITHUB — mrm0x90
+
+Sube README.md, BADGES.md y la carpeta assets al repositorio público mrm0x90/mrm0x90. Si ya existe, sustituye README.md y añade los archivos nuevos de assets. No necesitas publicar GitHub Pages ni configurar Actions.
+
+La navegación se basa en enlaces, búsquedas GitHub y bloques details/summary. El reto de Dot no ejecuta código ni guarda puntos. Los badges de seguidores y estrellas dependen de Shields.io y pueden estar en caché o no estar disponibles. Los filtros de lenguajes no representan conocimientos declarados. No se han comprobado las URLs contra tu cuenta nueva ni probado el render en GitHub.
