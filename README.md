@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner.jpg">
-    <img src="./assets/banner.gif" width="100%" alt="mrm0x90 — Software, systems & digital experiences">
+    <img src="./assets/banner.gif" width="100%" alt="mrm0x90 — Software, systems &amp; digital experiences">
   </picture>
 </p>
 
@@ -10,149 +10,144 @@
   <a href="#stack"><img src="./assets/nav-stack.svg" alt="Stack"></a>
   <a href="#projects"><img src="./assets/nav-projects.svg" alt="Projects"></a>
   <a href="#activity"><img src="./assets/nav-activity.svg" alt="Activity"></a>
-  <a href="#dot"><img src="./assets/nav-dot.svg" alt="Dot"></a>
+  <a href="#support"><img src="./assets/nav-support.svg" alt="Support"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mrm0x90?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/mrm0x90?style=flat-square&label=Followers&logo=github&color=FF5364&labelColor=171723"></a>
-  <a href="https://github.com/mrm0x90?tab=repositories"><img alt="Stars" src="https://img.shields.io/github/stars/mrm0x90?style=flat-square&label=Stars&logo=github&color=8957B8&labelColor=171723"></a>
+  <a href="https://github.com/mrm0x90?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/mrm0x90?style=for-the-badge&amp;label=Followers&amp;logo=github&amp;color=FF858B&amp;labelColor=1B1B2B"></a>
+  <a href="https://github.com/mrm0x90?tab=repositories"><img alt="Stars" src="https://img.shields.io/github/stars/mrm0x90?style=for-the-badge&amp;label=Stars&amp;logo=github&amp;color=C5B2FA&amp;labelColor=1B1B2B"></a>
 </p>
 
 ## About
 
-Independent development, software and digital experiences. A space for useful tools, experiments and ideas.
+Independent developer interested in software, systems and digital experiences. I build useful tools, explore new ideas and enjoy turning concepts into working software.
 
-<details>
-<summary><b>More about this profile</b></summary>
-
-A personal workspace for code and learning, with a little retro-inspired visual identity.
-
-</details>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/workspace.jpg">
+    <img src="./assets/workspace.gif" width="100%" alt="Two Dots moving across a retro Japanese landscape">
+  </picture>
+</p>
 
 ## Stack
 
-<!-- Add confirmed personal technologies here. Do not list skills you have not used. -->
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolkit.jpg">
+    <img src="./assets/toolkit.gif" width="100%" alt="Dot moves between code, web, data and operations">
+  </picture>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-171723?style=for-the-badge&logo=github&logoColor=FF7886)](https://github.com/mrm0x90?tab=repositories)
+A selection of languages, frameworks and tools. Each badge opens its official website or documentation.
 
-<details>
-<summary><b>Browse repositories by language</b> — click to expand</summary>
+### Languages
 
-Choose a language to search my public repositories. These are navigation filters, not a list of claimed skills; a filter may have no results.
+[![Python](./assets/badges/1-python-0.svg)](https://www.python.org/)
+[![JavaScript](./assets/badges/1-javascript-1.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![TypeScript](./assets/badges/1-typescript-2.svg)](https://www.typescriptlang.org/)
+[![C](./assets/badges/1-c-3.svg)](https://en.cppreference.com/w/c)
+[![C++](./assets/badges/1-c-4.svg)](https://isocpp.org/)
+[![C#](./assets/badges/1-c-5.svg)](https://learn.microsoft.com/en-us/dotnet/csharp/)
+[![Java](./assets/badges/1-java-6.svg)](https://openjdk.org/)
+[![Go](./assets/badges/1-go-7.svg)](https://go.dev/)
+[![Rust](./assets/badges/1-rust-8.svg)](https://www.rust-lang.org/)
+[![PHP](./assets/badges/1-php-9.svg)](https://www.php.net/)
 
-[![Python](https://img.shields.io/badge/Python-171723?style=for-the-badge&logo=python&logoColor=FF7886)](https://github.com/search?q=user%3Amrm0x90%20language%3APython&type=repositories)
-[![JavaScript](https://img.shields.io/badge/JavaScript-171723?style=for-the-badge&logo=javascript&logoColor=FF7886)](https://github.com/search?q=user%3Amrm0x90%20language%3AJavaScript&type=repositories)
-[![TypeScript](https://img.shields.io/badge/TypeScript-171723?style=for-the-badge&logo=typescript&logoColor=FF7886)](https://github.com/search?q=user%3Amrm0x90%20language%3ATypeScript&type=repositories)
-[![C](https://img.shields.io/badge/C-171723?style=for-the-badge&logo=c&logoColor=FF7886)](https://github.com/search?q=user%3Amrm0x90%20language%3AC&type=repositories)
-[![C++](https://img.shields.io/badge/C%2B%2B-171723?style=for-the-badge&logo=cplusplus&logoColor=FF7886)](https://github.com/search?q=user%3Amrm0x90%20language%3AC%2B%2B&type=repositories)
-[![Rust](https://img.shields.io/badge/Rust-171723?style=for-the-badge&logo=rust&logoColor=FF7886)](https://github.com/search?q=user%3Amrm0x90%20language%3ARust&type=repositories)
-[![Go](https://img.shields.io/badge/Go-171723?style=for-the-badge&logo=go&logoColor=FF7886)](https://github.com/search?q=user%3Amrm0x90%20language%3AGo&type=repositories)
-[![Java](https://img.shields.io/badge/Java-171723?style=for-the-badge&logo=openjdk&logoColor=FF7886)](https://github.com/search?q=user%3Amrm0x90%20language%3AJava&type=repositories)
-[![HTML](https://img.shields.io/badge/HTML-171723?style=for-the-badge&logo=html5&logoColor=FF7886)](https://github.com/search?q=user%3Amrm0x90%20language%3AHTML&type=repositories)
-[![CSS](https://img.shields.io/badge/CSS-171723?style=for-the-badge&logo=css&logoColor=FF7886)](https://github.com/search?q=user%3Amrm0x90%20language%3ACSS&type=repositories)
+### Frontend
 
-</details>
+[![HTML5](./assets/badges/2-html5-0.svg)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](./assets/badges/2-css3-1.svg)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![React](./assets/badges/2-react-2.svg)](https://react.dev/)
+[![Next.js](./assets/badges/2-next-js-3.svg)](https://nextjs.org/)
+[![Vue.js](./assets/badges/2-vue-js-4.svg)](https://vuejs.org/)
+[![Tailwind CSS](./assets/badges/2-tailwind-css-5.svg)](https://tailwindcss.com/)
+[![Vite](./assets/badges/2-vite-6.svg)](https://vite.dev/)
 
-<details>
-<summary><b>Badge library</b></summary>
+### Backend & APIs
 
-[Explore the badge collection](./BADGES.md) — available icons for future additions to this profile.
+[![Node.js](./assets/badges/3-node-js-0.svg)](https://nodejs.org/)
+[![Express](./assets/badges/3-express-1.svg)](https://expressjs.com/)
+[![FastAPI](./assets/badges/3-fastapi-2.svg)](https://fastapi.tiangolo.com/)
+[![Flask](./assets/badges/3-flask-3.svg)](https://flask.palletsprojects.com/)
+[![Django](./assets/badges/3-django-4.svg)](https://www.djangoproject.com/)
+[![.NET](./assets/badges/3-net-5.svg)](https://dotnet.microsoft.com/)
 
-</details>
+### Databases & caching
+
+[![PostgreSQL](./assets/badges/4-postgresql-0.svg)](https://www.postgresql.org/)
+[![MySQL](./assets/badges/4-mysql-1.svg)](https://www.mysql.com/)
+[![SQLite](./assets/badges/4-sqlite-2.svg)](https://sqlite.org/)
+[![MongoDB](./assets/badges/4-mongodb-3.svg)](https://www.mongodb.com/)
+[![Redis](./assets/badges/4-redis-4.svg)](https://redis.io/)
+
+### Infrastructure & systems
+
+[![Linux](./assets/badges/5-linux-0.svg)](https://www.kernel.org/)
+[![Docker](./assets/badges/5-docker-1.svg)](https://www.docker.com/)
+[![Kubernetes](./assets/badges/5-kubernetes-2.svg)](https://kubernetes.io/)
+[![Nginx](./assets/badges/5-nginx-3.svg)](https://nginx.org/)
+[![Cloudflare](./assets/badges/5-cloudflare-4.svg)](https://www.cloudflare.com/)
+[![Terraform](./assets/badges/5-terraform-5.svg)](https://developer.hashicorp.com/terraform)
+[![Bash](./assets/badges/5-bash-6.svg)](https://www.gnu.org/software/bash/)
+
+### Developer tools & AI
+
+[![Git](./assets/badges/6-git-0.svg)](https://git-scm.com/)
+[![GitHub](./assets/badges/6-github-1.svg)](https://github.com/)
+[![VS Code](./assets/badges/6-vs-code-2.svg)](https://code.visualstudio.com/)
+[![Postman](./assets/badges/6-postman-3.svg)](https://www.postman.com/)
+[![Ollama](./assets/badges/6-ollama-4.svg)](https://ollama.com/)
 
 ## Projects
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/mrm0x90?tab=repositories"><img src="./assets/card-code.svg" alt="Browse public repositories" width="100%"></a></td>
-<td width="50%"><a href="https://github.com/mrm0x90"><img src="./assets/card-updates.svg" alt="View GitHub activity" width="100%"></a></td>
-</tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/project-path.jpg">
+    <img src="./assets/project-path.gif" width="100%" alt="Dots travel across design, build and ship stages">
+  </picture>
+</p>
 
-<details>
-<summary><b>Explore by category</b></summary>
+<p align="center">
+  <a href="https://github.com/mrm0x90?tab=repositories"><img src="./assets/repositories.svg" width="48%" alt="Browse public repositories"></a>
+  <a href="https://github.com/mrm0x90?tab=repositories&amp;sort=updated"><img src="./assets/updates.svg" width="48%" alt="Recently updated repositories"></a>
+</p>
 
-| Category | Browse |
-| --- | --- |
-| All repositories | [Open list](https://github.com/mrm0x90?tab=repositories) |
-| Source repositories | [Search non-forks](https://github.com/search?q=user%3Amrm0x90%20fork%3Afalse&type=repositories) |
-| Forked repositories | [Search forks](https://github.com/search?q=user%3Amrm0x90%20fork%3Aonly&type=repositories) |
-| Stars | [Starred projects](https://github.com/mrm0x90?tab=stars) |
-
-</details>
+<p align="center"><a href="https://github.com/search?q=user%3Amrm0x90%20fork%3Afalse&amp;type=repositories">Original repositories</a> · <a href="https://github.com/search?q=user%3Amrm0x90%20fork%3Aonly&amp;type=repositories">Forks</a> · <a href="https://github.com/mrm0x90?tab=stars">Starred projects</a></p>
 
 ## Activity
 
-<p align="center"><a href="https://github.com/mrm0x90"><img src="https://img.shields.io/badge/View-contribution%20calendar-8957B8?style=for-the-badge&logo=github&labelColor=171723" alt="Open native GitHub contribution calendar"></a></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity-signal.jpg">
+    <img src="./assets/activity-signal.gif" width="100%" alt="Dot with a decorative animated signal, not a data chart">
+  </picture>
+</p>
 
-<details>
-<summary><b>Explore public activity</b></summary>
+<p align="center">
+  <a href="https://github.com/search?q=author%3Amrm0x90%20is%3Apr&amp;type=pullrequests"><img src="./assets/pulls.svg" width="48%" alt="Public pull requests"></a>
+  <a href="https://github.com/search?q=author%3Amrm0x90%20is%3Aissue&amp;type=issues"><img src="./assets/issues.svg" width="48%" alt="Public issues"></a>
+</p>
 
-- [Public repositories](https://github.com/mrm0x90?tab=repositories)
-- [Public pull requests](https://github.com/search?q=author%3Amrm0x90%20is%3Apr&type=pullrequests)
-- [Public issues](https://github.com/search?q=author%3Amrm0x90%20is%3Aissue&type=issues)
+<p align="center"><a href="https://github.com/mrm0x90#contribution-graph">View contribution calendar ↗</a></p>
 
-The native GitHub contribution calendar is available on the profile. Badge counts are supplied by Shields.io and may be cached.
+## Support
 
-</details>
+If you find my projects useful and would like to support future development, you can buy me a coffee.
 
-## Dot
+<p align="center">
+  <a href="https://buymeacoffee.com/mrm0x90">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/coffee.jpg">
+    <img src="./assets/coffee.gif" width="100%" alt="Buy Me a Coffee — two Dots and a steaming cup">
+  </picture>
+  </a>
+</p>
 
-<p align="center"><img src="./assets/dot.jpg" alt="Dot wearing 0x90 headphones in a Japanese retro landscape" width="180"></p>
-<p align="center"><b>A little break from the code.</b></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/footer.jpg">
+    <img src="./assets/footer.gif" width="100%" alt="Two Dots moving across a forest landscape">
+  </picture>
+</p>
 
-<details>
-<summary><b>Open Dot's desk</b></summary>
-
-```text
-MRM / DOT
-> help
-  [code] [break] [0x90]
-```
-
-<details>
-<summary>code — open the workspace</summary>
-
-[Explore the public repositories](https://github.com/mrm0x90?tab=repositories).
-
-</details>
-
-<details>
-<summary>break — take a mini challenge</summary>
-
-Dot found three instructions. Which one lets the CPU move on without performing an operation on the data?
-
-<details>
-<summary>A · MOV</summary>
-
-Not quite. MOV copies a value. Try another option.
-
-</details>
-<details>
-<summary>B · NOP</summary>
-
-Correct. On x86, the one-byte NOP encoding is `0x90`.
-
-</details>
-<details>
-<summary>C · ADD</summary>
-
-Not quite. ADD performs arithmetic. Try another option.
-
-</details>
-
-</details>
-
-<details>
-<summary>0x90 — hidden note</summary>
-
-`90h` / `10010000` / `NOP`
-
-The tiny reference behind the headphones.
-
-</details>
-
-</details>
-
-<p align="center"><img src="./assets/footer.gif" width="100%" alt=""></p>
-<p align="center"><sub>MRM · 0x90</sub> · <a href="#about">Back to top ↑</a></p>
+<p align="center"><sub>MRM · 0x90</sub> · <a href="#about">Back to About ↑</a></p>

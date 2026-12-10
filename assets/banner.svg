@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">MRM — mrm0x90</title><desc id="desc">A minimal retro Japanese landscape with a coral sunset, forest and pagoda.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171827"/><stop offset="1" stop-color="#302238"/></linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffad81"/><stop offset="1" stop-color="#e85875"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#171827"/><stop offset="0.57" stop-color="#171827" stop-opacity=".94"/><stop offset="1" stop-color="#171827" stop-opacity="0"/></linearGradient>
+    <clipPath id="round"><rect width="1200" height="340" rx="18"/></clipPath>
+    <clipPath id="disc"><circle cx="945" cy="138" r="100"/></clipPath>
+    <g id="pine"><path d="M0 0 -12 23 -6 22 -17 38 -8 36 -22 52 -3 50 -3 62 3 62 3 50 22 52 8 36 17 38 6 22 12 23Z"/></g>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="340" fill="url(#sky)"/>
+    <g clip-path="url(#disc)" fill="url(#sun)"><circle cx="945" cy="138" r="100"/><path d="M835 163H1055M835 180H1055M835 199H1055M835 220H1055" fill="none" stroke="#302238" stroke-width="6"/></g>
+    <path d="M570 262 720 137 804 201 867 148 1018 252 1120 176 1200 219V340H570Z" fill="#51405c"/>
+    <path d="M590 285 740 199 849 267 1005 193 1115 244 1200 215V340H590Z" fill="#39324d"/>
+    <path d="M550 310 720 252 835 291 966 244 1090 287 1200 248V340H550Z" fill="#242638"/>
+    <g fill="#1c2030">
+      <use href="#pine" transform="translate(775 268) scale(.8)"/><use href="#pine" transform="translate(804 248) scale(1.2)"/><use href="#pine" transform="translate(844 282) scale(.8)"/><use href="#pine" transform="translate(880 268) scale(.9)"/><use href="#pine" transform="translate(1025 269) scale(1.1)"/><use href="#pine" transform="translate(1140 266) scale(1.1)"/><use href="#pine" transform="translate(1180 247) scale(1.5)"/>
+    </g>
+    <g transform="translate(1083 182)" fill="#202033">
+      <path d="M-24 112H24V118H-24Z M-18 83H18V112H-18Z M-15 58H15V84H-15Z M-11 34H11V61H-11Z M-2 0H2V28H-2Z"/>
+      <path d="M0 19Q-13 39 -36 38L-28 43H28L36 38Q13 39 0 19Z M0 43Q-16 65 -43 64L-34 70H34L43 64Q16 65 0 43Z M0 68Q-20 92 -51 90L-40 96H40L51 90Q20 92 0 68Z"/>
+      <g fill="#f49a77"><rect x="-4" y="46" width="8" height="8" rx="1"/><rect x="-9" y="74" width="6" height="7" rx="1"/><rect x="3" y="74" width="6" height="7" rx="1"/><rect x="-11" y="100" width="8" height="9" rx="1"/><rect x="3" y="100" width="8" height="9" rx="1"/></g>
+    </g>
+    <rect width="1200" height="340" fill="url(#fade)"/>
+    <path d="M66 58H110" stroke="#f18a86" stroke-width="4" stroke-linecap="round"/>
+    <text x="66" y="97" fill="#bcb6cb" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">INDEPENDENT DEVELOPER</text>
+    <text x="62" y="183" fill="#f5f1ee" font-family="Arial, sans-serif" font-weight="700" font-size="76" letter-spacing="-3">mrm<tspan fill="#f18a86">0x90</tspan></text>
+    <text x="67" y="229" fill="#ddd6e2" font-family="Arial, sans-serif" font-size="23">Software, systems and digital experiences.</text>
+    <text x="68" y="291" fill="#a49db4" font-family="monospace" font-size="13" letter-spacing="2">PERSONAL PROJECTS / OPEN SOURCE / EXPERIMENTS</text>
+  </g>
+</svg>
